@@ -120,7 +120,7 @@ open_to:
 [![Gmail](https://img.shields.io/badge/dev.manu.acc%40gmail.com-5B21B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dev.manu.acc@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/manu--chauhan-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manu-chauhan-2704142a7)
 [![GitHub](https://img.shields.io/badge/devmanu01-4C1D95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/devmanu01)
-[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-link.com)
+[![Portfolio]([https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://myportfolio-psi-indol.vercel.app/)
 
 </div>
 
